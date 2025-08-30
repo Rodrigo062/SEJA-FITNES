@@ -1,0 +1,109 @@
+:root {
+    --bg: #f6fbf7;
+    --card: #ffffff;
+    --muted: #6b7280;
+    --brand-1: #0f9d58;
+    --brand-2: #06b66a;
+    --accent: #0b7f45;
+    --shadow: 0 8px 30px rgba(15,157,88,0.12);
+    --radius: 18px;
+    --gap: 20px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: #0f1720;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background: var(--card);
+    border-radius: var(--radius);
+    padding: 20px;
+    box-shadow: var(--shadow);
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+p.lead {
+    color: var(--muted);
+}
+
+.price {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--accent);
+    margin: 15px 0;
+}
+
+.btn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.btn-kiw {
+    background: linear-gradient(90deg, var(--brand-1), var(--brand-2));
+    color: #fff;
+}
+
+.btn-wsp {
+    background: #25D366;
+    color: #fff;
+}
+
+.btn-ig {
+    background: #E1306C;
+    color: #fff;
+}
+
+.features {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.feature {
+    background: #f0fff3;
+    padding: 10px;
+    border-radius: 12px;
+    flex: 1;
+}
+
+.feature h4 {
+    margin-bottom: 5px;
+}
+
+.feature p {
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+footer {
+    margin-top: 40px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
